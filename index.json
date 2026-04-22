@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "name": "iPhone 15 Pro Max",
+    "description": "Apple flagship with A17 Pro chip",
+    "price": 1200,
+    "image": "https://i.pinimg.com/webp85/736x/20/78/aa/2078aa60db3cb611f884774708b1a3d6.webp"
+  },
+  {
+    "id": 2,
+    "name": "Samsung Galaxy S24 Ultra",
+    "description": "Samsung premium flagship with S Pen",
+    "price": 1300,
+    "image": "https://i.pinimg.com/webp85/736x/24/22/32/24223258deb2711a6cfb6ffe2ba3b5e9.webp"
+  },
+  {
+    "id": 3,
+    "name": "Google Pixel 8 Pro",
+    "description": "Google flagship with AI camera",
+    "price": 999,
+    "image": "https://i.pinimg.com/1200x/ed/93/e5/ed93e514854b5aac82409189a813db4e.jpg"
+  },
+  {
+    "id": 4,
+    "name": "OnePlus 12",
+    "description": "High-performance flagship killer",
+    "price": 800,
+    "image": "https://i.pinimg.com/1200x/49/cf/bd/49cfbd65424b4b03fc1097739536510a.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Xiaomi 14 Ultra",
+    "description": "Leica camera flagship",
+    "price": 900,
+    "image": "https://i.pinimg.com/1200x/86/26/9a/86269ac3bf4f93b11581c15d653637a9.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Oppo Find X7 Ultra",
+    "description": "Premium camera-focused flagship",
+    "price": 950,
+    "image": "https://i.pinimg.com/1200x/e1/20/8c/e1208cb36add77ca73853236f2f26a70.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Vivo X100 Ultra",
+    "description": "Flagship with ZEISS camera",
+    "price": 900,
+    "image": "https://i.pinimg.com/1200x/47/97/b9/4797b9fc176197c4a3b085d4af2b9a36.jpg"
+  },
+  {
+    "id": 8,
+    "name": "Sony Xperia 1 V",
+    "description": "Professional camera smartphone",
+    "price": 1200,
+    "image": "https://i.pinimg.com/1200x/b0/92/84/b09284a3468ef83c4e61916df572e1eb.jpg"
+  },
+  {
+    "id": 9,
+    "name": "Huawei Mate 60 Pro",
+    "description": "High-end Huawei flagship",
+    "price": 1100,
+    "image": "https://i.pinimg.com/1200x/bc/56/39/bc56399eca6d7e09e2f58864ab0cc58e.jpg"
+  },
+  {
+    "id": 10,
+    "name": "ASUS ROG Phone 8 Pro",
+    "description": "Gaming flagship smartphone",
+    "price": 1200,
+    "image": "https://i.pinimg.com/736x/36/de/48/36de4810aecdd3756ba6e4713c0d5394.jpg"
+  }
+]
